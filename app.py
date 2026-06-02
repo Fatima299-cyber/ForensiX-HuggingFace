@@ -156,7 +156,6 @@ def extract_metadata(image):
 def create_confusion_matrix(results):
     """Create confusion matrix visualization (simplified for demo)"""
     fig, ax = plt.subplots(figsize=(6, 5))
-    # Sample data - replace with actual metrics
     matrix = np.array([[85, 15], [10, 90]])
     ax.matshow(matrix, cmap='Blues', alpha=0.8)
     
@@ -401,7 +400,7 @@ with gr.Blocks(title="ForensiX - Image Forgery Detection",theme=gr.themes.Soft()
             )
         with gr.Column():
             metadata_output = gr.Textbox(
-            label="🧾 Image Metadata",
+            label="📈 Sample Confusion Matrix (Demonstration)",
             lines=12
             )
     history_output = gr.Textbox(
